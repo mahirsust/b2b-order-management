@@ -1,0 +1,8 @@
+﻿.vscode/
+.idea/
+*.log
+.env
+.env.local
+node_modules/
+vendor/
+dist/
