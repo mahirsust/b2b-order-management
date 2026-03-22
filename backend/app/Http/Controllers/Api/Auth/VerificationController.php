@@ -12,7 +12,7 @@ class VerificationController extends Controller
     {
         $user = User::findOrFail($id);
 
-        if (!hash_equals(sha1($user->getEmailForVerification()), $hash)) {
+        if (! hash_equals(sha1($user->getEmailForVerification()), $hash)) {
             return response()->json([
                 'message' => 'Invalid verification link.',
             ], 403);
