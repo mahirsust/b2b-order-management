@@ -8,7 +8,9 @@ use App\Services\AuthService;
 
 class RegisterController extends Controller
 {
-    public function __construct(private AuthService $authService) {}
+    public function __construct(private AuthService $authService)
+    {
+    }
 
     public function register(RegisterRequest $request)
     {

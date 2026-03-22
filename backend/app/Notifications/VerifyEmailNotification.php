@@ -32,7 +32,7 @@ class VerifyEmailNotification extends VerifyEmail
     {
         $verificationUrl = $this->verificationUrl($notifiable);
 
-        return (new MailMessage)
+        return (new MailMessage())
             ->subject('Verify Your Email Address - B2B Order Management')
             ->greeting('Hello ' . $notifiable->name . '!')
             ->line('Please click the button below to verify your email address.')

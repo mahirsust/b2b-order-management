@@ -8,7 +8,9 @@ use App\Services\AuthService;
 
 class ForgotPasswordController extends Controller
 {
-    public function __construct(private AuthService $authService) {}
+    public function __construct(private AuthService $authService)
+    {
+    }
 
     public function __invoke(ForgotPasswordRequest $request)
     {
