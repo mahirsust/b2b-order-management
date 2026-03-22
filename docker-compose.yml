@@ -54,6 +54,16 @@ services:
       DB_USERNAME: b2b_user
       DB_PASSWORD: b2b_password
 
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: b2b_mailpit
+    restart: unless-stopped
+    ports:
+      - "8025:8025"
+      - "1025:1025"
+    networks:
+      - b2b_network
+
   nginx:
     build:
       context: ./devops/docker/nginx
